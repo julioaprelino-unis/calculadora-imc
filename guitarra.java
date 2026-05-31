@@ -1,16 +1,13 @@
 public class guitarra {
 
-    // Atributos
     String marca;
     String modelo;
     int quantidadeCordas;
 
-    // Método para tocar
     public void tocar() {
         System.out.println("A guitarra está tocando!");
     }
 
-    // Método principal
     public static void main(String[] args) {
 
         guitarra minhaGuitarra = new guitarra();
